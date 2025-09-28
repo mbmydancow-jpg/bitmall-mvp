@@ -1,0 +1,41 @@
+{
+  "name": "bitmall-mvp",
+  "version": "1.0.0",
+  "description": "BITMALL - Modern Crypto Trading Platform MVP with USDT Demo System",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "crypto",
+    "trading",
+    "usdt",
+    "react",
+    "nodejs",
+    "mongodb",
+    "jwt",
+    "e-commerce"
+  ],
+  "author": "BITMALL Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/bitmall-mvp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/bitmall-mvp/issues"
+  },
+  "homepage": "https://bitmall.com"
+}

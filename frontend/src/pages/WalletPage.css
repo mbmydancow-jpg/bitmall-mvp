@@ -1,0 +1,219 @@
+/* BITMALL Wallet Page Styles */
+.wallet-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  margin-top: 100px; /* Account for fixed navbar */
+}
+
+.wallet-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.wallet-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #FFD700;
+  margin-bottom: 0.5rem;
+}
+
+.wallet-subtitle {
+  font-size: 1.125rem;
+  color: #9CA3AF;
+}
+
+/* Balance Card */
+.balance-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.balance-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.balance-amount {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.balance-amount i {
+  font-size: 2rem;
+}
+
+.balance-value {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.balance-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.faucet-btn {
+  font-size: 1.125rem;
+  padding: 1rem 2rem;
+}
+
+/* Transfer Card */
+.transfer-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.transfer-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #FFD700;
+}
+
+.transfer-form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #E5E7EB;
+}
+
+.transfer-btn {
+  justify-self: start;
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+}
+
+/* Transactions Card */
+.transactions-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 1.5rem;
+  padding: 2rem;
+}
+
+.transactions-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #FFD700;
+}
+
+.transactions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.transaction-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.transaction-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: rgba(255, 215, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.transaction-icon i {
+  font-size: 1.25rem;
+}
+
+.transaction-details {
+  flex: 1;
+}
+
+.transaction-type {
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.transaction-date {
+  font-size: 0.875rem;
+  color: #9CA3AF;
+}
+
+.transaction-note {
+  font-size: 0.875rem;
+  color: #D1D5DB;
+  margin-top: 0.25rem;
+}
+
+.transaction-amount {
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.amount-positive {
+  color: #10B981;
+}
+
+.amount-negative {
+  color: #EF4444;
+}
+
+.no-transactions {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #9CA3AF;
+}
+
+.no-transactions i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.25rem;
+  color: #9CA3AF;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .transfer-form {
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+  }
+  
+  .transfer-btn {
+    grid-column: span 2;
+  }
+}
+
+/* Utility Classes */
+.mr-2 {
+  margin-right: 0.5rem;
+}

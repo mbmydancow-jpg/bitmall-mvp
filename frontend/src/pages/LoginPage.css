@@ -1,0 +1,67 @@
+/* BITMALL Login Page Styles */
+.login-container {
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 2rem;
+  margin-top: 120px; /* Account for fixed navbar */
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+.login-container h1 {
+  text-align: center;
+  color: #FFD700;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.login-form .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #E5E7EB;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: rgba(31, 41, 55, 1);
+  border: 1px solid rgba(75, 85, 99, 1);
+  border-radius: 0.5rem;
+  color: #ffffff;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #FFD700;
+  box-shadow: 0 0 0 1px #FFD700;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 1rem;
+  background-color: #FFD700;
+  color: #000000;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #FCD34D;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
