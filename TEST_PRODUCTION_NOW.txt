@@ -1,0 +1,30 @@
+🧪 TEST PRODUCTION - CHECKLIST
+
+BACKEND TEST:
+1. BUKA: https://your-backend-url.onrender.com/api/products
+2. HARUS MUNCUL: JSON response dengan array products
+3. JIKA ERROR: Check environment variables di Render
+
+FRONTEND COMPLETE FLOW TEST:
+1. BUKA: https://your-frontend-url.netlify.app
+2. REGISTER: Buat akun baru (contoh: test@production.com)
+3. LOGIN: Masuk dengan akun yang baru dibuat
+4. WALLET: Klik saldo USDT di navbar → masuk wallet page
+5. FAUCET: Klik "Demo Faucet (+100 USDT)" → saldo jadi 100 USDT
+6. ADD PRODUCT: Klik "Add Product" → tambah produk baru
+7. PURCHASE: Di homepage, klik "Buy with USDT" → saldo berkurang
+8. VERIFY: Cek di wallet bahwa transaksi tercatat
+
+MOBILE TEST:
+9. BUKA di mobile browser
+10. TEST responsive design
+
+SUCCESS INDICATORS:
+✅ Backend API return JSON
+✅ Frontend load dengan tema BITMALL gelap-emas
+✅ Register/Login working
+✅ USDT faucet add 100 USDT
+✅ Product purchase deduct balance
+✅ Mobile responsive
+
+JIKA SEMUA ✅ → BITMALL MVP LIVE SUKSES!

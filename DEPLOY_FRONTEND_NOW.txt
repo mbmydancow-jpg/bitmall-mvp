@@ -1,0 +1,24 @@
+🌐 DEPLOY FRONTEND - LANGKAH EKSEKUSI
+
+1. BUKA TAB BARU: https://netlify.com
+2. KLIK "Sign up"
+3. DAFTAR dengan email atau GitHub
+
+SETELAH LOGIN:
+4. KLIK "Add new site" → "Deploy manually"
+5. BUKA Windows Explorer: D:\administrator\bitmall-mvp\frontend\build
+6. SELECT ALL FILES: Ctrl+A (pilih semua file di folder build)
+7. DRAG & DROP ke area Netlify
+8. TUNGGU 2-3 menit
+9. COPY URL: https://amazing-app-xxx.netlify.app
+
+UPDATE CONFIGURATION:
+10. EDIT file: D:\administrator\bitmall-mvp\frontend\src\config.js
+11. LINE 5: Ganti dengan backend URL dari Render
+    Contoh: 'https://bitmall-backend-abc123.onrender.com'
+12. BUKA TERMINAL:
+    cd D:\administrator\bitmall-mvp\frontend
+    npm run build
+13. UPLOAD ULANG folder build yang baru ke Netlify
+
+SELESAI! FRONTEND LIVE!
